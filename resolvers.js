@@ -54,7 +54,7 @@ export default {
       if (typeof args.note.text === "string") {
         foundNote.text = args.note.text;
       }
-
+      // return updated note
       return foundNote;
     }
   },
